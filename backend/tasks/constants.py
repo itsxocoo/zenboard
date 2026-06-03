@@ -1,0 +1,2 @@
+PASSWORD_RESET_SALT = 'zenboard.password-reset'
+PASSWORD_RESET_MAX_AGE_SECONDS = 60 * 60

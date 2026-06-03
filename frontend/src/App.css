@@ -1,0 +1,168 @@
+/*Global and Font Styles*/
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/*Main Application Container*/
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/*Input Section*/
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#task-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#add-button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#add-button:hover {
+    background-color: #218838;
+}
+
+
+
+.controls-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+#task-counter {
+    font-weight: bold;
+    color: #555;
+    margin: 0;
+}
+
+.filters button {
+    background: none;
+    border: 1px solid #ccc;
+    color: #555;
+    padding: 5px 10px;
+    margin-left: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.filters button:hover {
+    background-color: #f0f0f0;
+}
+
+.filters button.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+/*Task List Style*/
+#task-list {
+    list-style: none;
+    padding: 0;
+}
+
+#task-list li {
+    background-color: #e9ecef;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease;
+    border-left: 5px solid #28a745; /* Indicador visual de la tarea */
+}
+
+/*Style for completed tasks*/
+.completed {
+    text-decoration: line-through;
+    color: #888;
+    background-color: #d1e7dd;
+    border-left: 5px solid #888; /* Color de indicador diferente */
+}
+
+/*Task buttons group*/
+.task-actions {
+    display: flex;
+    gap: 5px;
+}
+
+/*Edit and Delete Buttons*/
+.edit-btn {
+    background: #007bff; /* Color azul para Editar */
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+    transition: background-color 0.3s ease;
+}
+
+.delete-btn {
+    background: #dc3545; /* Color rojo para Eliminar */
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+    transition: background-color 0.3s ease;
+}
+
+.edit-btn:hover { background-color: #0056b3; }
+.delete-btn:hover { background-color: #c82333; }
+
+/* Styling for the input field during edit mode */
+.task-text input {
+    border: 1px solid #007bff;
+    padding: 5px;
+    border-radius: 3px;
+    font-size: 16px;
+    width: 100%;
+}
+
+.task-text {
+    flex-grow: 1;
+}

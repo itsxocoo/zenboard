@@ -1,0 +1,24 @@
+/* Themed scrollbars (replace the default bright/white bar) */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(180, 130, 60, 0.35) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background-color: rgba(180, 130, 60, 0.35);
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(217, 160, 80, 0.55);
+}
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
